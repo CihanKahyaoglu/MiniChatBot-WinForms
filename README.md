@@ -36,5 +36,5 @@ Eşleşme yoksa `"Soru Yanıtı Bulunamadı"` mesajı gösterilir.
 
 ## Lisans
 
-Bu proje **kişisel öğrenim ve deneme amaçlı**dır.  
-Dilediğiniz şekilde kullanabilirsiniz, referans belirtmek yeterlidir.
+Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.  
+Dilediğiniz şekilde kullanabilirsiniz, fakat orijinal yazarı belirtmek gereklidir.
